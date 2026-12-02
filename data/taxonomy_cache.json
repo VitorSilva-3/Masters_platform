@@ -75249,5 +75249,502 @@
             "rank": "genus",
             "name": "Braarudosphaera"
         }
+    ],
+    "Westiellopsis prolifica": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Nostocales"
+        },
+        {
+            "rank": "family",
+            "name": "Hapalosiphonaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Westiellopsis"
+        }
+    ],
+    "Hydrocoryne sp. BLCC-M267": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Nostocales"
+        },
+        {
+            "rank": "family",
+            "name": "Aphanizomenonaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Hydrocoryne"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Hydrocoryne (in: cyanobacteria)"
+        }
+    ],
+    "Thermosynechococcus sp. CL-2": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Acaryochloridales"
+        },
+        {
+            "rank": "family",
+            "name": "Thermosynechococcaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Thermosynechococcus"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Thermosynechococcus"
+        }
+    ],
+    "Hydrocoryne soluta": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Nostocales"
+        },
+        {
+            "rank": "family",
+            "name": "Aphanizomenonaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Hydrocoryne"
+        }
+    ],
+    "Microseira sp. LEGE 241717": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "subclass",
+            "name": "Oscillatoriophycideae"
+        },
+        {
+            "rank": "order",
+            "name": "Aerosakkonematales"
+        },
+        {
+            "rank": "family",
+            "name": "Aerosakkonemataceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Microseira"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Microseira"
+        }
+    ],
+    "Sodalinema sp. ZYS": "Taxonomy ID not found.",
+    "Cyanobium sp. Banyoles10m": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Synechococcales"
+        },
+        {
+            "rank": "family",
+            "name": "Prochlorococcaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Cyanobium"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Cyanobium"
+        }
+    ],
+    "Sirenicapillaria rigida": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "subclass",
+            "name": "Oscillatoriophycideae"
+        },
+        {
+            "rank": "order",
+            "name": "Oscillatoriales"
+        },
+        {
+            "rank": "family",
+            "name": "Sirenicapillariaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Sirenicapillaria"
+        }
+    ],
+    "Timaviella sp. IMP-BG-628": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Oculatellales"
+        },
+        {
+            "rank": "family",
+            "name": "Oculatellaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Timaviella"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Timaviella"
+        }
+    ],
+    "Cyanobium sp. ASM-1": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Synechococcales"
+        },
+        {
+            "rank": "family",
+            "name": "Prochlorococcaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Cyanobium"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Cyanobium"
+        }
+    ],
+    "Hydrocoryne sp. BLCC-M104": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Nostocales"
+        },
+        {
+            "rank": "family",
+            "name": "Aphanizomenonaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Hydrocoryne"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Hydrocoryne (in: cyanobacteria)"
+        }
+    ],
+    "Cyanobium sp. ASM-2": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Synechococcales"
+        },
+        {
+            "rank": "family",
+            "name": "Prochlorococcaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Cyanobium"
+        },
+        {
+            "rank": "no rank",
+            "name": "unclassified Cyanobium"
+        }
+    ],
+    "Hydrocoryne enteromorphoides": [
+        {
+            "rank": "cellular root",
+            "name": "cellular organisms"
+        },
+        {
+            "rank": "domain",
+            "name": "Bacteria"
+        },
+        {
+            "rank": "kingdom",
+            "name": "Bacillati"
+        },
+        {
+            "rank": "clade",
+            "name": "Cyanobacteriota/Melainabacteria group"
+        },
+        {
+            "rank": "phylum",
+            "name": "Cyanobacteriota"
+        },
+        {
+            "rank": "class",
+            "name": "Cyanophyceae"
+        },
+        {
+            "rank": "order",
+            "name": "Nostocales"
+        },
+        {
+            "rank": "family",
+            "name": "Aphanizomenonaceae"
+        },
+        {
+            "rank": "genus",
+            "name": "Hydrocoryne"
+        }
     ]
 }
