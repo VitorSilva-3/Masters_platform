@@ -129,7 +129,7 @@ class BiotransformationMatchmaker:
                 matched_enzymes.update(current_pathway_enzymes)
                 matched_transporters.update(current_pathway_transporters)
 
-            is_simple_sugar = ("Simple_Sugars" in pathway_name or "Fructose" in pathway_name or pathway_name in ["glucose", "fructose", "galactose", "sucrose"])
+            is_simple_sugar = ("Simple_Sugars" in pathway_name or "Fructose" in pathway_name or pathway_name in ["glucose", "fructose", "galactose"])
             vector.append(self._calculate_pathway_score(enzyme_fraction, has_trans, is_simple_sugar))
 
         return np.array(vector).reshape(1, -1), list(matched_enzymes), list(matched_transporters)
@@ -153,14 +153,8 @@ class BiotransformationMatchmaker:
         for strain in unique_strains:
             strain_vector, found_ecs, found_trans = self._vectorize_strain(strain, self.pathways, active_pathways)
             
-            # Novo Cálculo: Multiplicamos o vetor da estirpe pelo vetor do resíduo.
-            # Se o resíduo tem muita celulose (ex: 0.8), vai valorizar muito o score da estirpe para a celulose.
-            # Se a estirpe não tem a via completa, o score (magnitude) é penalizado, não importa o ângulo.
             weighted_scores = np.multiply(residue_vector[0], strain_vector[0])
             
-            # Normalizamos o score final para uma escala de 0 a 10
-            # A soma máxima possível de weighted_scores ocorre se a estirpe tiver nota 1.0 em todas 
-            # as vias que o resíduo exige.
             max_possible_score = np.sum(residue_vector[0])
             if max_possible_score > 0:
                 final_score = (np.sum(weighted_scores) / max_possible_score) * 10
@@ -193,9 +187,6 @@ class BiotransformationMatchmaker:
         for strain in unique_strains:
             strain_vector, found_ecs, found_trans = self._vectorize_strain(strain, self.pure_sugars_pathways, active_pathways)
             
-            # Para açúcares puros, o vetor do açúcar é 1.0. 
-            # Logo, o Índice é diretamente o score da estirpe para essa via * 10.
-            # Aqui localizamos o índice da via no vetor para extrair o score.
             pathway_idx = list(self.pure_sugars_pathways.keys()).index(sugar_name_lower)
             strain_score = strain_vector[0][pathway_idx]
             
